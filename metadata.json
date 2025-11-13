@@ -1,0 +1,7 @@
+{
+  "name": "Language Learning Support System",
+  "description": "An AI-powered platform to help users improve their language skills through speech recognition for pronunciation practice and intelligent grammar correction.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
